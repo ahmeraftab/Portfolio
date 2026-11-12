@@ -39,9 +39,9 @@ export const metadata: Metadata = {
   description: SITE.pitch,
   keywords: [
     "Ahmer Aftab",
-    "Software Engineer",
+    "Full Stack Developer",
     "AI Developer",
-    "Full Stack Engineer",
+    "Software Engineer",
     "RAG Pipelines",
     "LLM Integration",
     "Next.js Developer",

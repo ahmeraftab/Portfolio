@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowDown, ArrowUpRight, Download, MapPin } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Download } from "lucide-react";
 import { HeroCanvas } from "@/components/hero-canvas";
 import { TypingRole } from "@/components/typing-role";
 import { Magnetic } from "@/components/magnetic";
@@ -103,7 +103,7 @@ export function Hero() {
               size="lg"
               nativeButton={false}
               className="h-12 rounded-full px-6 text-base"
-              render={<a href={SITE.resumeUrl} download data-cursor-hover />}
+              render={<a href={SITE.resumeUrl} download="Ahmer_Aftab_Resume.pdf" data-cursor-hover />}
             >
               Download Resume
               <Download className="size-4" />

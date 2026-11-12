@@ -21,12 +21,12 @@ const FOCUS = [
   {
     icon: Layers,
     title: "Full-Stack Delivery",
-    body: "Production features across web and mobile — from backend architecture and APIs down to considered, fast interfaces.",
+    body: "Production features across web and mobile, from backend architecture and APIs down to considered, fast interfaces.",
   },
   {
     icon: Rocket,
     title: "Shipped, Not Demoed",
-    body: "Latency, cost per request, graceful failure states — the details that separate a prototype from a real product.",
+    body: "Access control, grounded answers, graceful failure states: the details that separate a prototype from a real product.",
   },
 ];
 
@@ -50,21 +50,20 @@ export function About() {
           <div className="flex flex-col gap-6">
             <Reveal delay={0.1}>
               <p className="text-lg leading-relaxed text-muted-foreground">
-                I&apos;m an AI-focused software engineer who spends most of my time in the AI layer of
-                modern products: RAG pipelines, LLM orchestration, and the plumbing that turns a
-                language model into something reliable enough to ship. My final year project was
-                a production-deployed multimodal RAG assistant handling document, voice, and image
-                queries in one pipeline, and I&apos;ve since shipped AI WhatsApp assistants,
-                branded chat concierges, and resume-analysis tools built the same way: grounded,
-                fast, and genuinely usable.
+                I&apos;m a full stack developer focused on AI: RAG pipelines, LLM integration, and
+                the engineering that turns a language model into something reliable enough to ship.
+                My final year project was a deployed multimodal RAG assistant handling document,
+                voice, and image queries in one pipeline, and I&apos;ve since built AI WhatsApp
+                assistants, branded chat concierges, and resume-analysis tools the same way:
+                grounded, fast, and genuinely usable.
               </p>
             </Reveal>
             <Reveal delay={0.18}>
               <p className="text-lg leading-relaxed text-muted-foreground">
-                I pair that with strong full-stack fundamentals from building production features
-                for a multi-role service marketplace across web and mobile. Based in Karachi,
-                Pakistan, and a CS graduate of Bahria University, I work with teams and founders
-                worldwide, on-site or remote.
+                Professionally, I build AI-powered business software for clients at NexTek, and
+                before that shipped web and mobile features for a production marketplace at
+                Evolisyss. Based in Karachi, Pakistan, and a CS graduate of Bahria University, I
+                work with teams and founders worldwide, on-site or remote.
               </p>
             </Reveal>
 

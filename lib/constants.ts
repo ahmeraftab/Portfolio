@@ -2,15 +2,15 @@
 // the hero, the footer, and structured data.
 export const SITE = {
   name: "Ahmer Aftab",
-  role: "AI-Focused Software Engineer",
+  role: "Full Stack Developer | AI & LLM Integration",
   taglines: [
-    "AI-Focused Software Engineer",
-    "Building AI Products That Ship",
+    "Full Stack Developer",
+    "AI & LLM Integration",
     "RAG Pipelines. LLM Integrations. Real Products.",
   ],
   location: "Karachi, Pakistan",
   pitch:
-    "I design and ship production AI products: multimodal RAG pipelines, LLM-powered chatbots, and agentic tools, all wrapped in full-stack web and mobile experiences that feel fast, considered, and built to last.",
+    "I build and ship AI-powered web and mobile products: multimodal RAG assistants, LLM features that answer questions from live business data, and the full-stack platforms around them, from database design through to deployment.",
   email: "ahmeraftab02@gmail.com",
   whatsapp: "https://wa.me/923150022499",
   resumeUrl: "/resume.pdf",

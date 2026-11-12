@@ -15,24 +15,29 @@ export const SKILLS: SkillCategory[] = [
       "MiniLM",
       "Whisper STT",
       "BLIP",
+      "Microsoft Semantic Kernel",
       "Vercel AI SDK",
     ],
   },
   {
     category: "Frontend",
-    items: ["React.js", "Next.js", "React Native", "TypeScript", "JavaScript", "Tailwind CSS", "HTML/CSS"],
+    items: ["React.js", "Next.js", "React Native (Expo)", "TypeScript", "JavaScript", "Tailwind CSS", "HTML/CSS"],
   },
   {
     category: "Backend",
-    items: ["FastAPI", "Node.js", "NestJS", "Prisma", "REST APIs", "Python", "C++"],
+    items: ["Node.js", "NestJS", "FastAPI", "Python", "Prisma", "REST APIs", "JWT Auth", "RBAC", "C++"],
   },
   {
     category: "Databases",
-    items: ["PostgreSQL", "Supabase", "MongoDB", "MySQL", "SQL Server"],
+    items: ["PostgreSQL", "Supabase", "MySQL", "SQL Server", "MongoDB"],
   },
   {
-    category: "Cloud & Data",
-    items: ["AWS (Lambda, S3, EC2)", "Oracle Cloud (OCI)", "Azure", "Docker", "Vercel", "Railway", "Render"],
+    category: "Data Engineering",
+    items: ["SQL", "ETL Pipelines", "Apache Airflow", "Snowflake", "Snowpipe", "Pandas", "scikit-learn", "Power BI", "Streamlit"],
+  },
+  {
+    category: "Cloud & DevOps",
+    items: ["AWS (Lambda, S3, EC2, CloudWatch)", "Oracle Cloud (OCI)", "Azure", "Docker", "Git", "CI/CD", "Vercel", "Railway", "Render"],
   },
 ];
 
@@ -54,9 +59,9 @@ export const PROJECTS: Project[] = [
     slug: "automated-domain-expert-chatbot",
     name: "Automated Domain Expert Chatbot",
     description:
-      "My final year project: a production-deployed multimodal RAG assistant that answers document, voice, and image queries in one unified AI pipeline.",
+      "My final year project: a deployed multimodal RAG assistant that lets users query their own documents by text, voice, or image in one unified AI pipeline.",
     longDescription:
-      "Built a multimodal RAG assistant supporting document, voice (Whisper STT), and image (BLIP captioning) queries. Implemented semantic chunking with MiniLM embeddings and ChromaDB vector search, with Google Gemini as the generative backbone for accurate, document-grounded Q&A. Deployed on a Hostinger VPS with per-user data isolation, MySQL persistence, and API-key-based third-party integration serving real production traffic.",
+      "Built a multimodal RAG assistant supporting document, voice (Whisper STT), and image (BLIP captioning) queries. Implemented semantic chunking with MiniLM embeddings and ChromaDB vector search, with Google Gemini as the generative backbone for accurate, document-grounded Q&A. Deployed on a Hostinger VPS with per-user data isolation, MySQL persistence, and API-key-based access for third-party integration.",
     tech: ["React", "FastAPI", "Google Gemini", "ChromaDB", "MiniLM", "Whisper STT", "BLIP", "MySQL", "Hostinger VPS"],
     // TODO: Add a live demo / GitHub link for this project once available.
     image: "/domain-expert-chatbot-1.jpg",
@@ -159,41 +164,41 @@ export const EXPERIENCE: ExperienceEntry[] = [
     start: "May 2026",
     end: "Present",
     bullets: [
-      "Built a procurement assistant (OpenAI GPT-4o) that lets users query live business data in natural language, including RAG-based document question answering.",
-      "Built a multi-tenant CRM platform using NestJS, Prisma, and Next.js, deployed on Oracle Cloud with a Supabase-hosted PostgreSQL database, contributing across the full stack from backend architecture through to feature delivery.",
-      "Collaborated directly with the client to translate business requirements into production-ready features.",
+      "Build AI features on OpenAI GPT-4o (Microsoft Semantic Kernel) that let users query live business data and documents in plain English, including RAG-based document Q&A.",
+      "Own backend architecture and database design for a multi-tenant SaaS platform (NestJS, Prisma, PostgreSQL), from initial schema design through to deployment on Oracle Cloud.",
+      "Work directly with the client to translate business requirements into production-ready features.",
     ],
   },
   {
-    role: "Software Engineer",
-    company: "Evolisyss",
+    role: "Full Stack Developer",
+    company: "Evolisyss, Karachi",
     start: "Sep 2025",
     end: "Mar 2026",
     bullets: [
-      "Delivered end-to-end features for a multi-role service marketplace across web and mobile using React, Next.js, and React Native, shipped across multiple production releases.",
-      "Designed and integrated RESTful backend APIs with PostgreSQL workflows, improving data consistency and reducing latency across core features.",
-      "Collaborated in agile sprints across frontend, backend, and QA to ship high-impact features on schedule.",
+      "Shipped web and mobile features for a multi-role service marketplace (React, Next.js, React Native) in agile sprints across multiple production releases.",
+      "Developed 30+ employer and customer screens across web and mobile, covering job posts, applicants, chat, and notifications.",
+      "Designed and integrated REST APIs on PostgreSQL, improving data consistency and reducing latency in core features.",
     ],
   },
   {
     role: "Web Developer Intern",
-    company: "PhantomCave Game Development",
+    company: "PhantomCave Game Development, Karachi",
     start: "Jul 2024",
     end: "Sep 2024",
     bullets: [
-      "Developed responsive web interfaces using HTML, CSS, and JavaScript; built Node.js backend APIs for game data management and player leaderboard features.",
-      "Designed SQL Server schemas for player authentication and game analytics, optimizing read and write performance for high-frequency operations.",
+      "Developed responsive web pages (HTML, CSS, JavaScript) and Node.js APIs for game data and player leaderboards.",
+      "Designed SQL Server schemas for player authentication and game analytics, tuned for high-frequency reads and writes.",
     ],
   },
   {
     role: "Data Engineer Intern",
-    company: "Bytewise Limited",
+    company: "Bytewise Limited, Remote",
     start: "Jun 2024",
     end: "Sep 2024",
     bullets: [
-      "Designed and implemented AWS-based data storage solutions using S3 to optimize data management and retrieval.",
-      "Automated data workflows using AWS-based ETL pipelines (Lambda, Airflow on EC2) to move data into S3, reducing manual intervention.",
-      "Built and improved Snowflake data warehouses, making queries faster and more scalable.",
+      "Automated data workflows with AWS ETL pipelines (Lambda, Airflow on EC2) loading into S3, reducing manual effort.",
+      "Built and tuned Snowflake data warehouses, improving query speed and scalability.",
+      "Designed S3-based data storage for reliable, efficient data management and retrieval.",
     ],
   },
 ];
