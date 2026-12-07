@@ -172,7 +172,7 @@ export const EXPERIENCE: ExperienceEntry[] = [
   {
     role: "Full Stack Developer",
     company: "Evolisyss, Karachi",
-    start: "Sep 2025",
+    start: "May 2025",
     end: "Mar 2026",
     bullets: [
       "Shipped web and mobile features for a multi-role service marketplace (React, Next.js, React Native) in agile sprints across multiple production releases.",
