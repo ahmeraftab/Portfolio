@@ -60,9 +60,11 @@ export function About() {
             </Reveal>
             <Reveal delay={0.18}>
               <p className="text-lg leading-relaxed text-muted-foreground">
-                Professionally, I build AI-powered business software for clients at NexTek, and
-                before that shipped web and mobile features for a production marketplace at
-                Evolisyss. Based in Karachi, Pakistan, and a CS graduate of Bahria University, I
+                Professionally, I have 1.5 years of building software for real clients. At NexTek I
+                own the backend of a multi-tenant CRM used by multiple companies, with an AI
+                assistant built in and unit and integration tests in Jest. Before that, at
+                Evolisyss, I shipped 30+ screens across web and mobile for a production
+                marketplace. Based in Karachi, Pakistan, and a CS graduate of Bahria University, I
                 work with teams and founders worldwide, on-site or remote.
               </p>
             </Reveal>

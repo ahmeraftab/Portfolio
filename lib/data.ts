@@ -37,7 +37,11 @@ export const SKILLS: SkillCategory[] = [
   },
   {
     category: "Cloud & DevOps",
-    items: ["AWS (Lambda, S3, EC2, CloudWatch)", "Oracle Cloud (OCI)", "Azure", "Docker", "Git", "CI/CD", "Vercel", "Railway", "Render"],
+    items: ["AWS (Lambda, S3, EC2, CloudWatch)", "Oracle Cloud (OCI)", "Azure", "Docker", "Vercel", "Railway", "Render"],
+  },
+  {
+    category: "Testing & Tools",
+    items: ["Jest", "Unit & Integration Testing", "Git", "Claude Code (AI-assisted dev)", "Agile / Scrum"],
   },
 ];
 
@@ -164,9 +168,10 @@ export const EXPERIENCE: ExperienceEntry[] = [
     start: "May 2026",
     end: "Present",
     bullets: [
-      "Build AI features on OpenAI GPT-4o (Microsoft Semantic Kernel) that let users query live business data and documents in plain English, including RAG-based document Q&A.",
-      "Own backend architecture and database design for a multi-tenant SaaS platform (NestJS, Prisma, PostgreSQL), from initial schema design through to deployment on Oracle Cloud.",
-      "Work directly with the client to translate business requirements into production-ready features.",
+      "Own backend architecture and database design for a multi-tenant CRM used by multiple companies (NestJS, Prisma, PostgreSQL), keeping each company's data separate and every user within their role through 90+ permissions.",
+      "Let users get answers from live business data in plain English, with no queries to write, through an OpenAI GPT-4o assistant that runs every request through the same permission checks as the rest of the app.",
+      "Removed the need for SQL in procurement with a multilingual .NET 8 and Semantic Kernel chatbot that validates every generated query as read-only and answers document questions with citations (RAG).",
+      "Prevent regressions with unit and integration tests (Jest), and turn client requirements into production-ready features deployed on Oracle Cloud.",
     ],
   },
   {
@@ -175,9 +180,10 @@ export const EXPERIENCE: ExperienceEntry[] = [
     start: "May 2025",
     end: "Mar 2026",
     bullets: [
-      "Shipped web and mobile features for a multi-role service marketplace (React, Next.js, React Native) in agile sprints across multiple production releases.",
-      "Developed 30+ employer and customer screens across web and mobile, covering job posts, applicants, chat, and notifications.",
-      "Designed and integrated REST APIs on PostgreSQL, improving data consistency and reducing latency in core features.",
+      "Connected agricultural vendors, workers, and customers by shipping web and mobile features (React, Next.js, React Native) for a marketplace spanning three verticals.",
+      "Delivered 30+ employer and customer screens across web and mobile, covering job posts, applicants, chat, and notifications.",
+      "Improved data consistency and cut latency in core features by designing REST APIs on PostgreSQL.",
+      "Gave each of 5 user types the right tools through role-based dashboards, and kept releases on schedule in agile sprints with frontend, backend, and QA engineers.",
     ],
   },
   {
@@ -186,8 +192,8 @@ export const EXPERIENCE: ExperienceEntry[] = [
     start: "Jul 2024",
     end: "Sep 2024",
     bullets: [
-      "Developed responsive web pages (HTML, CSS, JavaScript) and Node.js APIs for game data and player leaderboards.",
-      "Designed SQL Server schemas for player authentication and game analytics, tuned for high-frequency reads and writes.",
+      "Kept player login and game analytics fast under high-frequency reads and writes by designing and tuning SQL Server schemas.",
+      "Served game data and player leaderboards through Node.js APIs and responsive web pages (HTML, CSS, JavaScript).",
     ],
   },
   {
@@ -196,9 +202,9 @@ export const EXPERIENCE: ExperienceEntry[] = [
     start: "Jun 2024",
     end: "Sep 2024",
     bullets: [
-      "Automated data workflows with AWS ETL pipelines (Lambda, Airflow on EC2) loading into S3, reducing manual effort.",
-      "Built and tuned Snowflake data warehouses, improving query speed and scalability.",
-      "Designed S3-based data storage for reliable, efficient data management and retrieval.",
+      "Reduced manual data handling by automating workflows with AWS ETL pipelines (Lambda, Airflow on EC2) loading into S3.",
+      "Sped up queries and improved scalability by building and tuning Snowflake data warehouses.",
+      "Made data retrieval reliable and efficient by designing S3-based data storage.",
     ],
   },
 ];
