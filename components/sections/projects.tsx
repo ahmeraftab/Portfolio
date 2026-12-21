@@ -25,7 +25,7 @@ export function Projects() {
           whileInView="visible"
           viewport={viewportOnce}
           variants={staggerContainer(0.12)}
-          className="mt-16 grid gap-6 sm:grid-cols-2"
+          className="mt-16 grid grid-cols-1 gap-6 sm:grid-cols-2"
         >
           {PROJECTS.map((project) => (
             <Reveal key={project.slug} className="group h-full">

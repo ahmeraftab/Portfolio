@@ -120,7 +120,7 @@ export const PROJECTS: Project[] = [
     description:
       "Final year team project: a multimodal RAG assistant that answers questions from users' documents by text, voice or image. No live demo is currently available.",
     longDescription:
-      "Team project (final year). The system uses semantic chunking, MiniLM embeddings and ChromaDB vector search, with Google Gemini generating document-grounded answers. Whisper (speech to text) and BLIP (image captioning) are pretrained models integrated for voice and image input; they were not trained. Deployed on a Hostinger VPS with per-user data isolation, MySQL persistence and API-key access. The deployment has since expired.",
+      "Team project (final year). My contributions were retrieval, vector embeddings, vector search, prompt construction, and the Whisper and BLIP integrations. The system uses semantic chunking, MiniLM embeddings and ChromaDB vector search, with Google Gemini generating document-grounded answers. Whisper (speech to text) and BLIP (image captioning) are pretrained models integrated for voice and image input; they were not trained. Deployed on a Hostinger VPS with per-user data isolation, MySQL persistence and API-key access. The deployment has since expired.",
     tech: ["React", "FastAPI", "Google Gemini", "ChromaDB", "MiniLM", "Whisper STT", "BLIP", "MySQL", "Hostinger VPS"],
     image: "/domain-expert-chatbot-1.jpg",
     imageKind: "app",
@@ -180,10 +180,10 @@ export const EXPERIENCE: ExperienceEntry[] = [
     start: "May 2026",
     end: "Present",
     bullets: [
-      "Own the backend architecture and database design of a multi-tenant CRM with 30+ screens, 100+ permissions and five user roles (NestJS, Prisma, PostgreSQL on Supabase, Next.js), deployed on Oracle Cloud.",
-      "Implemented a GPT-4o assistant that lets users query live business data in plain English, enforcing the same access permissions as the rest of the app.",
+      "eClients (commercial project delivered by our three-person team): I personally developed it and own its backend architecture and database design. A multi-tenant CRM with 30+ screens, 100+ permissions and five user roles, built with NestJS, Prisma, PostgreSQL on Supabase and Next.js, deployed on Oracle Cloud.",
+      "Implemented the GPT-4o assistant in eClients that lets users query live business data in plain English, enforcing existing access permissions.",
       "Work directly with the client on requirements and write unit and integration tests with Jest.",
-      "Contributed to a three-person team that delivered a GPT-4o-powered procurement assistant on .NET 8.",
+      "ePurchase (commercial project, three-person team): contributed to delivering an AI-powered procurement assistant using GPT-4o and .NET 8. My implementation contribution was limited.",
     ],
   },
   {
@@ -194,7 +194,7 @@ export const EXPERIENCE: ExperienceEntry[] = [
     bullets: [
       "Shipped web and mobile features (React, Next.js, React Native) for a multi-role service marketplace.",
       "Delivered 30+ employer and customer screens across web and mobile, covering job posts, applicants, chat, and notifications.",
-      "Improved data consistency and cut latency in core features by designing REST APIs on PostgreSQL.",
+      "Designed REST APIs and PostgreSQL data workflows for core features such as job posts, applications, chat and notifications.",
       "Built role-based dashboards for five user types and worked in agile sprints with frontend, backend and QA engineers across production releases.",
     ],
   },
@@ -204,7 +204,7 @@ export const EXPERIENCE: ExperienceEntry[] = [
     start: "Jul 2024",
     end: "Sep 2024",
     bullets: [
-      "Kept player login and game analytics fast under high-frequency reads and writes by designing and tuning SQL Server schemas.",
+      "Designed SQL Server schemas for player authentication and game analytics.",
       "Served game data and player leaderboards through Node.js APIs and responsive web pages (HTML, CSS, JavaScript).",
     ],
   },
@@ -214,9 +214,9 @@ export const EXPERIENCE: ExperienceEntry[] = [
     start: "Jun 2024",
     end: "Sep 2024",
     bullets: [
-      "Reduced manual data handling by automating workflows with AWS ETL pipelines (Lambda, Airflow on EC2) loading into S3.",
-      "Sped up queries and improved scalability by building and tuning Snowflake data warehouses.",
-      "Made data retrieval reliable and efficient by designing S3-based data storage.",
+      "Automated data workflows with AWS ETL pipelines (Lambda, Airflow on EC2) loading into S3.",
+      "Built and maintained Snowflake data warehouses.",
+      "Designed S3-based data storage.",
     ],
   },
 ];
