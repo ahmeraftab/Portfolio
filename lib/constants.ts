@@ -2,15 +2,15 @@
 // the hero, the footer, and structured data.
 export const SITE = {
   name: "Ahmer Aftab",
-  role: "Full Stack Developer | AI & LLM Integration",
+  role: "Applied AI Engineer | RAG, LLM Integration & AI SaaS",
   taglines: [
-    "Full Stack Developer",
-    "AI & LLM Integration",
-    "RAG Pipelines. LLM Integrations. Real Products.",
+    "Applied AI Engineer",
+    "RAG & LLM Integration",
+    "AI-Powered SaaS. Full-Stack Delivery.",
   ],
   location: "Karachi, Pakistan",
   pitch:
-    "I build and ship AI-powered web and mobile products: multimodal RAG assistants, LLM features that answer questions from live business data, and the full-stack platforms around them, from database design through to deployment.",
+    "I build AI-powered web applications: RAG assistants that answer from business documents, LLM features that answer questions from live business data, and the full-stack applications around them, from database design to deployment.",
   email: "ahmeraftab02@gmail.com",
   whatsapp: "https://wa.me/923150022499",
   resumeUrl: "/resume.pdf",
@@ -38,7 +38,7 @@ type Stat = {
 };
 
 export const STATS: Stat[] = [
-  { label: "Projects Shipped", value: 7, suffix: "+" },
+  { label: "Projects Built", value: 8, suffix: "" },
   { label: "Technologies", value: 30, suffix: "+" },
   { label: "Years Building", value: 1, suffix: "+" },
   { label: "Remote & On-site", value: 100, suffix: "%", isText: "Available" },

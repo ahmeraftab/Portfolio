@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     "Ahmer Aftab",
     "Full Stack Developer",
     "AI Developer",
-    "Software Engineer",
+    "Applied AI Engineer",
     "RAG Pipelines",
     "LLM Integration",
     "Next.js Developer",

@@ -16,7 +16,7 @@ const FOCUS = [
   {
     icon: Brain,
     title: "The AI Layer",
-    body: "RAG pipelines, LLM orchestration, and the plumbing that turns a model into something reliable enough to ship.",
+    body: "RAG assistants over documents and business data, LLM integration, and the plumbing that makes a model's answers dependable.",
   },
   {
     icon: Layers,
@@ -25,8 +25,8 @@ const FOCUS = [
   },
   {
     icon: Rocket,
-    title: "Shipped, Not Demoed",
-    body: "Access control, grounded answers, graceful failure states: the details that separate a prototype from a real product.",
+    title: "Built Carefully",
+    body: "Access control, grounded answers, graceful failure states: the details that separate a prototype from a usable product.",
   },
 ];
 
@@ -50,20 +50,20 @@ export function About() {
           <div className="flex flex-col gap-6">
             <Reveal delay={0.1}>
               <p className="text-lg leading-relaxed text-muted-foreground">
-                I&apos;m a full stack developer focused on AI: RAG pipelines, LLM integration, and
-                the engineering that turns a language model into something reliable enough to ship.
-                My final year project was a deployed multimodal RAG assistant handling document,
-                voice, and image queries in one pipeline, and I&apos;ve since built AI WhatsApp
-                assistants, branded chat concierges, and resume-analysis tools the same way:
-                grounded, fast, and genuinely usable.
+                I&apos;m an applied AI engineer with a full-stack background: RAG assistants, LLM
+                integration, and AI-powered SaaS applications. My final year team project was a
+                multimodal RAG assistant handling document, voice, and image queries, and I&apos;ve
+                since built, on my own, an AI WhatsApp assistant, a restaurant chat concierge, a
+                marketplace with an AI listing helper, and a resume-analysis tool.
               </p>
             </Reveal>
             <Reveal delay={0.18}>
               <p className="text-lg leading-relaxed text-muted-foreground">
                 Professionally, I have 1.5 years of building software for real clients. At NexTek I
-                own the backend of a multi-tenant CRM used by multiple companies, with an AI
-                assistant built in and unit and integration tests in Jest. Before that, at
-                Evolisyss, I shipped 30+ screens across web and mobile for a production
+                own the backend architecture and database design of a multi-tenant CRM with 100+
+                permissions and five user roles, and I implemented a GPT-4o assistant that answers
+                questions about live business data within each user&apos;s permissions. Before that,
+                at Evolisyss, I shipped 30+ screens across web and mobile for a service
                 marketplace. Based in Karachi, Pakistan, and a CS graduate of Bahria University, I
                 work with teams and founders worldwide, on-site or remote.
               </p>

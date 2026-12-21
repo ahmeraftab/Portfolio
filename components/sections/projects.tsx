@@ -17,7 +17,7 @@ export function Projects() {
         <SectionHeading
           eyebrow="FEATURED WORK"
           title="Selected projects"
-          description="A mix of production AI products and full-stack builds. Live links and source where available."
+          description="RAG assistants, AI-powered applications and data projects. AI projects are marked as solo or team. Live links and source where available."
         />
 
         <motion.div
