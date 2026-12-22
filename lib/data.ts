@@ -106,7 +106,7 @@ export const PROJECTS: Project[] = [
     description:
       "Solo project. An AI concierge chatbot for a fictional Italian restaurant that answers from the restaurant's own information, with streaming replies.",
     longDescription:
-      "Built solo. A RAG pipeline over 16 restaurant knowledge chunks, retrieved at runtime by cosine similarity, with token-by-token streaming through the Vercel AI SDK. The assistant is instructed to answer from the restaurant's information and to point guests to the restaurant's phone line when it lacks details. Includes a filterable menu page and a password-protected admin dashboard (sample data).",
+      "Built solo. A RAG pipeline over 16 restaurant knowledge chunks, retrieved at runtime by cosine similarity, with the answer streamed to the guest through the Vercel AI SDK. The assistant is instructed to answer from the restaurant's information and to point guests to the restaurant's phone line when it lacks details. Includes a filterable menu page and a password-protected admin dashboard (sample data).",
     tech: ["Next.js 16", "TypeScript", "Tailwind CSS", "Google Gemini", "Vercel AI SDK", "Framer Motion"],
     liveUrl: "https://bella-cucina-roan.vercel.app",
     githubUrl: "https://github.com/ahmeraftab/bella-cucina",
@@ -183,7 +183,7 @@ export const EXPERIENCE: ExperienceEntry[] = [
       "eClients (commercial project delivered by our three-person team): I personally developed it and own its backend architecture and database design. A multi-tenant CRM with 30+ screens, 100+ permissions and five user roles, built with NestJS, Prisma, PostgreSQL on Supabase and Next.js, deployed on Oracle Cloud.",
       "Implemented the GPT-4o assistant in eClients that lets users query live business data in plain English, enforcing existing access permissions.",
       "Work directly with the client on requirements and write unit and integration tests with Jest.",
-      "ePurchase (commercial project, three-person team): contributed to delivering an AI-powered procurement assistant using GPT-4o and .NET 8. My implementation contribution was limited.",
+      "Our three-person team also delivered ePurchase, an AI-powered procurement assistant using GPT-4o and .NET 8.",
     ],
   },
   {
